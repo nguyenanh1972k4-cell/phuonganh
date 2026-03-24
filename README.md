@@ -1,2 +1,23 @@
-# phuonganh
-# 👋 Phương Anh  Sinh viên K61 Nhật thương mại – FTU. KOC &amp; giáo viên livestream tại Edura.   Kỹ năng: sáng tạo nội dung TikTok, bắt trend, xây dựng thương hiệu cá nhân, tối ưu tương tác livestream.   Ngôn ngữ: JLPT N2, HSK3, tiếng Anh cơ bản.   Yêu thích công nghệ, marketing và ứng dụng vào giáo dục.
+# Hi, I'm Phương Anh 👋
+
+🎓 K61 Japanese Business Student – FTU  
+💡 KOC & Japanese Livestream Teacher at Edura  
+📍 Vietnam  
+
+## 🔧 Skills
+- Content creation (TikTok, trend analysis)
+- Livestream engagement & personal branding
+- Basic HTML, CSS
+- Japanese (JLPT N2), Chinese (HSK3), English (basic)
+
+## 📂 Experience
+- KOC (TikTok content creator)
+- Japanese livestream teacher (Edura)
+
+## 🎯 Interests
+- TikTok trends & digital marketing
+- Music & Chinese animation audio
+- Applying technology in education
+
+## 📫 Contact
+- Email: yourmail@gmail.com
